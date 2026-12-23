@@ -1,6 +1,6 @@
 # HU-85 — Verificación de simultaneidad, elegibilidad e inicio único
 
-Fuente: [HU-85.4 #488](https://github.com/Nexus-Battle-VI/Nexus-Battle-Management/issues/488). Contrato verificado: `hu-85-tournament-encounter-administration-v1` (Infraestructura, **propuesta pendiente de revisión por los responsables**: nada de lo que sigue la presenta como aprobada).
+Fuente: [HU-85.4 #488](https://github.com/Dabji/Nexus-Battle-Management/issues/488). Contrato verificado: `hu-85-tournament-encounter-administration-v1` (Infraestructura, **propuesta pendiente de revisión por los responsables**: nada de lo que sigue la presenta como aprobada).
 
 **Actualización (8 de octubre de 2026).** Después de este informe se integró en Tournament (PR #12) la ampliación v3 de HU-85: modalidades SOLO/DUO/TRIO, ventana de aceptación de 120 segundos por ronda, avance por ausencia y sorteo (contrato [torneos-v3.0.0](https://github.com/Nexus-Battle-VI/Nexus-Battle-Infrastructure/blob/develop/docs/contracts/torneos-v3.0.0.md)). Este informe cubre la administración Preparar/Iniciar y se re-ejecutó sobre ese `develop` con el Combat actual: unitarias, HTTP y Combat real 364 de 364 y cobertura de sentencias 96,2 %; PostgreSQL real 60 de 61 a la primera, con una prueba de v3 (`match-acceptance`, «Final por ausencia…») que superó el límite fijo de 30 s en esta máquina y pasa con un límite mayor. La regla de ausencia de v3 la verifican las pruebas de ese PR, no este informe.
 
