@@ -267,8 +267,7 @@ export class MatchAcceptance {
     requireActiveTournament(await this.tournaments.read(id))
     const s = await this.store.read(id, encounterId)
     requireRule(
-      s !== null &&
-        s.phase === 'CLOSED' &&
+      s?.phase === 'CLOSED' &&
         s.decision === 'COMBAT' &&
         this.clock.now().getTime() >= new Date(s.window.acceptanceClosesAt).getTime() &&
         acceptanceCounts(s).every((c) => c === s.teamSize),
