@@ -216,7 +216,7 @@ export class EncounterAdministration {
     })
     await this.project(encounter)
     const current = await this.encounters.findOne(encounter.tournamentId, encounter.encounterId)
-    if (current !== null && current.status === 'READY' && current.bracketMetadata !== undefined)
+    if (current?.status === 'READY' && current.bracketMetadata !== undefined)
       // Combat ya aceptó el inicio pero la lectura del registro aún no lo
       // refleja: se marca en curso sin inventar `startedAt`; la proyección lo
       // completa con el instante autoritativo de Combat.
